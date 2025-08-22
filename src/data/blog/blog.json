@@ -1,0 +1,43 @@
+ [{
+    "image": "BlogC",
+    "category": "Web Development",
+    "date": "May 27, 2023",
+    "title": "Mastering Front-End Development: Essential HTML, CSS, and JavaScript Skills",
+    "author": "Jenny Wilson"
+  }
+  , {
+    "image": "BlogD",
+    "category": "Web Development",
+    "date": "May 27, 2023",
+    "title": "Mastering Front-End Development: Essential HTML, CSS, and JavaScript Skills",
+    "author": "John Doe"
+  },
+  {
+    "image": "BlogC",
+    "category": "Web Development",
+    "date": "May 27, 2023",
+    "title": "Mastering Front-End Development: Essential HTML, CSS, and JavaScript Skills",
+    "author": "John Doe"
+  },
+  {
+    "image": "BlogD",
+    "category": "Web Development",
+    "date": "May 27, 2023",
+    "title": "Mastering Front-End Development: Essential HTML, CSS, and JavaScript Skills",
+    "author": "John Doe"
+  },
+  {
+    "image": "BlogE",
+    "category": "Web Development",
+    "date": "May 27, 2023",
+    "title": "Mastering Front-End Development: Essential HTML, CSS, and JavaScript Skills",
+    "author": "John Doe"
+  },
+  {
+    "image": "BlogG",
+    "category": "Web Development",
+    "date": "May 27, 2023",
+    "title": "Mastering Front-End Development: Essential HTML, CSS, and JavaScript Skills",
+    "author": "John Doe"
+  }
+]
